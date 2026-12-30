@@ -103,6 +103,11 @@
     "gen-dist-npm": "./scripts/generate-dist-npm.sh",
     "test-module-import": "node ./scripts/test-module-import.cjs"
   },
+  "overrides": {
+    "@typescript-eslint/typescript-estree@7": {
+      "minimatch": "^11.0.8"
+    }
+  },
   "engines": {
     "node": ">=18.17.1",
     "npm": ">=9.6.7"
